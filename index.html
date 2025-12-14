@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÓKRA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#003e20] text-white">
+    <audio id="bgMusic" loop>
+        <source src="assets/Tyler, The Creator - OKRA - Tyler, The Creator.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <nav class="flex justify-center py-5">
+        <img src="assets/ÓKRA.png" alt="" class="w-20">
+    </nav>
+
+    <section class="relative flex flex-col justify-center items-center h-screen">
+        <h1 class="text-5xl xl:text-7xl new-amsterdam-semibold">ÓKRA STUDIO</h1>
+        <p class="text- new-amsterdam-regular">Étoile le Étern</p>
+        <button onclick="toggleMusic()" class="absolute right-1 bottom-1">
+            <img src="/assets/speaker.png" alt="">
+        </button>
+    </section>
+
+    <section class="h-screen p-3">
+        <div class="flex flex-col gap-5">
+            <a href="" class="text-6xl xl:text-9xl new-amsterdam-semibold text-[#84898e] hover:text-white hover:-translate-y-1 duration-300">Home</a>
+            <a href="" class="text-6xl xl:text-9xl new-amsterdam-semibold text-[#84898e] hover:text-white hover:-translate-y-1 duration-300">Gallery</a>
+            <a href="" class="text-6xl xl:text-9xl new-amsterdam-semibold text-[#84898e] hover:text-white hover:-translate-y-1 duration-300">About Us</a>
+            <a href="" class="text-6xl xl:text-9xl new-amsterdam-semibold text-[#84898e] hover:text-white hover:-translate-y-1 duration-300">Contact Us</a>
+        </div>
+        <div class="flex items-center justify-center">
+            <img src="assets/ÓKRA (2).png" alt="" class="mt-10 animate-spin">
+        </div>
+    </section>
+
+
+
+    
+    <script>
+        function toggleMusic() {
+            const music = document.getElementById("bgMusic");
+
+            if (music.paused) {
+            music.volume = 0.5;
+            music.play();
+            } else {
+            music.pause();
+            }
+        }
+    </script>
+</body>
+</html>
